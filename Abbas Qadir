@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abbas Qadir Uber Fleet</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #111;
+        color: #f1f1f1;
+    }
+
+    header {
+        padding: 60px 20px;
+        text-align: center;
+        background: #000;
+    }
+
+    h1 {
+        font-size: 40px;
+        margin: 0;
+        color: #fff;
+    }
+
+    h2 {
+        color: #fff;
+        border-left: 4px solid #fff;
+        padding-left: 10px;
+    }
+
+    p {
+        line-height: 1.6;
+        color: #ddd;
+    }
+
+    section {
+        padding: 40px 20px;
+        max-width: 800px;
+        margin: auto;
+    }
+
+    .service-box {
+        background: #1a1a1a;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 6px;
+        border: 1px solid #333;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        background: #000;
+        color: #aaa;
+        font-size: 14px;
+    }
+
+    a {
+        color: #fff;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Abbas Qadir Uber Fleet</h1>
+    <p>Uber Eats fleet services — trusted support for riders</p>
+</header>
+
+<section id="about">
+    <h2>About</h2>
+    <p>
+        I operate a reliable Uber Eats delivery fleet where couriers receive 75% of their earnings. 
+        Payments are made in cash every Wednesday. My goal is to offer a smooth working experience 
+        for delivery partners, helping them stay active, supported, and earning without stress.
+        <br><br>
+        <strong>Currently, I am accepting new couriers whose fleet has been closed.</strong>
+    </p>
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+
+    <div class="service-box">
+        <strong>Fleet Acceptance</strong>
+        <p>Currently accepting new couriers whose Uber Eats fleet was recently closed.</p>
+    </div>
+
+    <div class="service-box">
+        <strong>Uber Eats Fleet Management</strong>
+        <p>Couriers receive 75% of earnings with weekly cash payments every Wednesday.</p>
+    </div>
+
+    <div class="service-box">
+        <strong>Account Setup & Activation</strong>
+        <p>Full guidance for new riders joining the fleet and starting work quickly.</p>
+    </div>
+
+    <div class="service-box">
+        <strong>Account Troubleshooting</strong>
+        <p>Help with document issues, profile errors, or onboarding delays.</p>
+    </div>
+
+    <div class="service-box">
+        <strong>Full Delivery Support</strong>
+        <p>Complete assistance for anyone working through my Uber Eats fleet.</p>
+    </div>
+
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Managing Uber Eats delivery fleet</li>
+        <li>Helping couriers start work fast</li>
+        <li>Handling document and profile issues</li>
+        <li>Weekly payment and earning support</li>
+        <li>Experience with Uber delivery processes</li>
+        <li>Supporting couriers whose fleets got closed</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:abbasqadirubereatsfleet@gmail.com">abbasqadirubereatsfleet@gmail.com</a></p>
+</section>
+
+<footer>
+    © 2025 Abbas Qadir Uber Fleet — All rights reserved.
+</footer>
+
+</body>
+</html>
+i want you to make a downloadable file also add my whatsapp icon  +919056577400
